@@ -5,4 +5,4 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_zizhan.mk
+    $(LOCAL_DIR)/lmodroid_zizhan.mk

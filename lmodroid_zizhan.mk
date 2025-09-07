@@ -8,9 +8,9 @@
 $(call inherit-product, device/xiaomi/zizhan/device.mk)
 
 # Inherit from common lineage configuration
-$(call inherit-product, vendor/lineage/config/common_full_foldable_book_telephony.mk)
+$(call inherit-product, vendor/lmodroid/config/common_full_foldable_book_telephony.mk)
 
-PRODUCT_NAME := lineage_zizhan
+PRODUCT_NAME := lmodroid_zizhan
 PRODUCT_DEVICE := zizhan
 PRODUCT_MANUFACTURER := Xiaomi
 PRODUCT_BRAND := Xiaomi
